@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Data Peruvian Analytics | Investigación personalizada para el Perú</title>
+  <meta name="description" content="Plataforma de investigación y análisis digital basada en inteligencia de fuentes abiertas (OSINT) en Perú."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner container">
+      <a href="#inicio" class="nav-logo">
+        <div class="logo-mark">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+            <circle cx="18" cy="18" r="17" stroke="#00C896" stroke-width="1.5"/>
+            <path d="M11 10 L13 8 L16 9 L19 8 L22 10 L24 12 L23 15 L25 18 L24 22 L22 26 L19 28 L16 27 L13 25 L11 22 L10 18 L11 14 Z" fill="none" stroke="#00C896" stroke-width="1.2" stroke-linejoin="round"/>
+            <circle cx="21" cy="15" r="5" fill="none" stroke="#00C896" stroke-width="1.5"/>
+            <line x1="25" y1="19" x2="28" y2="22" stroke="#00C896" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-primary">Data Peruvian</span>
+          <span class="logo-secondary">Analytics</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio" class="nav-link">Inicio</a></li>
+        <li><a href="#servicios" class="nav-link">Servicios</a></li>
+        <li><a href="#como-funciona" class="nav-link">Cómo funciona</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+
+      <a href="https://wa.me/51921943761?text=Hola%20quiero%20solicitar%20una%20investigacion%20en%20Data%20Peruvian%20Analytics" target="_blank" class="btn btn-primary nav-cta">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.93 11.93 0 0 0 12 0C5.37 0 0 5.37 0 12c0 2.11.55 4.16 1.6 5.97L0 24l6.23-1.57A12 12 0 0 0 12 24c6.63 0 12-5.37 12-12a11.93 11.93 0 0 0-3.48-8.52zM12 22a10 10 0 0 1-5.11-1.4l-.37-.22-3.7.93.99-3.6-.24-.38A10 10 0 1 1 12 22zm5.5-7.5c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07a8.15 8.15 0 0 1-2.4-1.48 9 9 0 0 1-1.66-2.07c-.17-.3-.02-.46.13-.6.14-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.07-.15-.68-1.63-.93-2.23-.24-.58-.49-.5-.68-.51-.17 0-.38-.02-.58-.02s-.53.07-.8.38c-.28.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.1 4.49.71.31 1.27.5 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.18-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+        Solicitar investigación
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <canvas id="particles-canvas"></canvas>
+    </div>
+
+    <div class="container hero-inner">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Inteligencia OSINT · Fuentes Públicas · Perú
+      </div>
+
+      <div class="hero-logo-display">
+        <svg width="80" height="80" viewBox="0 0 36 36" fill="none">
+          <circle cx="18" cy="18" r="17" stroke="#00C896" stroke-width="1.2"/>
+          <path d="M11 10 L13 8 L16 9 L19 8 L22 10 L24 12 L23 15 L25 18 L24 22 L22 26 L19 28 L16 27 L13 25 L11 22 L10 18 L11 14 Z" fill="none" stroke="#00C896" stroke-width="1.2" stroke-linejoin="round"/>
+          <circle cx="21" cy="15" r="5" fill="none" stroke="#00C896" stroke-width="1.5"/>
+          <line x1="25" y1="19" x2="28" y2="22" stroke="#00C896" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="line-1">DATA PERUVIAN</span>
+        <span class="line-2 accent">ANALYTICS</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Plataforma de investigación y análisis digital basada en<br/>
+        fuentes abiertas y privadas<strong>(OSINT)</strong> en Perú.
+      </p>
+
+      <p class="hero-desc">
+        Utilizamos herramientas avanzadas de inteligencia de fuentes abiertas y privadas para analizar información pública,
+        verificar datos y generar reportes de investigación digital.
+      </p>
+
+      <div class="hero-actions">
+        <a href="https://wa.me/51921943761?text=Hola%20quiero%20solicitar%20una%20investigacion%20en%20Data%20Peruvian%20Analytics" target="_blank" class="btn btn-primary btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.93 11.93 0 0 0 12 0C5.37 0 0 5.37 0 12c0 2.11.55 4.16 1.6 5.97L0 24l6.23-1.57A12 12 0 0 0 12 24c6.63 0 12-5.37 12-12a11.93 11.93 0 0 0-3.48-8.52zM12 22a10 10 0 0 1-5.11-1.4l-.37-.22-3.7.93.99-3.6-.24-.38A10 10 0 1 1 12 22zm5.5-7.5c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07a8.15 8.15 0 0 1-2.4-1.48 9 9 0 0 1-1.66-2.07c-.17-.3-.02-.46.13-.6.14-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.07-.15-.68-1.63-.93-2.23-.24-.58-.49-.5-.68-.51-.17 0-.38-.02-.58-.02s-.53.07-.8.38c-.28.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.1 4.49.71.31 1.27.5 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.18-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+          Solicitar investigación
+        </a>
+        <a href="#servicios" class="btn btn-ghost btn-lg">
+          Ver servicios
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Fuentes públicas</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">OSINT</span><span class="stat-label">Metodología legal</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">4</span><span class="stat-label">Tipos de análisis</span></div>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="section services" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nuestros servicios</span>
+        <h2 class="section-title">Investigación digital <span class="accent">profesional</span></h2>
+        <p class="section-desc">Análisis especializados utilizando herramientas OSINT, fuentes públicas y privadas disponibles en internet.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card" data-index="01">
+          <div class="card-glow"></div>
+          <div class="card-number">01</div>
+          <div class="card-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+              <circle cx="20" cy="14" r="7" stroke="#00C896" stroke-width="1.8"/>
+              <path d="M6 36c0-7.73 6.27-14 14-14s14 6.27 14 14" stroke="#00C896" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="32" cy="10" r="4" fill="none" stroke="#00C896" stroke-width="1.5"/>
+              <line x1="35" y1="13" x2="38" y2="16" stroke="#00C896" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Investigación de personas</h3>
+          <p class="card-desc">Análisis de información pública y privada disponible en internet utilizando herramientas OSINT. Identifica presencia digital, perfiles públicos, actividad en redes sociales y coincidencias en fuentes abiertas.</p>
+          <div class="card-tags">
+            <span>Redes sociales</span>
+            <span>Presencia digital</span>
+            <span>Perfiles públicos</span>
+          </div>
+          <a href="https://wa.me/51921943761?text=Hola%20quiero%20solicitar%20una%20investigacion%20de%20PERSONAS%20en%20Data%20Peruvian%20Analytics" target="_blank" class="btn btn-card">
+            Solicitar investigación
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card" data-index="02">
+          <div class="card-glow"></div>
+          <div class="card-number">02</div>
+          <div class="card-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+              <rect x="4" y="16" width="32" height="14" rx="4" stroke="#00C896" stroke-width="1.8"/>
+              <path d="M8 16l4-8h16l4 8" stroke="#00C896" stroke-width="1.8" stroke-linejoin="round"/>
+              <circle cx="12" cy="30" r="4" stroke="#00C896" stroke-width="1.8"/>
+              <circle cx="28" cy="30" r="4" stroke="#00C896" stroke-width="1.8"/>
+              <circle cx="32" cy="14" r="4" fill="none" stroke="#00C896" stroke-width="1.5"/>
+              <line x1="35" y1="17" x2="38" y2="20" stroke="#00C896" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Investigación de vehículos</h3>
+          <p class="card-desc">Análisis de información pública y privada relacionada con vehículos mediante fuentes abiertas. Verificación de coincidencias digitales, referencias públicas y datos visibles en plataformas abiertas.</p>
+          <div class="card-tags">
+            <span>Plataformas públicas</span>
+            <span>Verificación digital</span>
+            <span>Referencias abiertas</span>
+          </div>
+          <a href="https://wa.me/51921943761?text=Hola%20quiero%20solicitar%20una%20investigacion%20de%20VEHICULOS%20en%20Data%20Peruvian%20Analytics" target="_blank" class="btn btn-card">
+            Solicitar investigación
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card featured" data-index="03">
+          <div class="card-glow"></div>
+          <div class="card-badge">Destacado</div>
+          <div class="card-number">03</div>
+          <div class="card-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+              <rect x="3" y="3" width="10" height="10" rx="2" stroke="#00C896" stroke-width="1.8"/>
+              <rect x="27" y="3" width="10" height="10" rx="2" stroke="#00C896" stroke-width="1.8"/>
+              <rect x="3" y="27" width="10" height="10" rx="2" stroke="#00C896" stroke-width="1.8"/>
+              <rect x="27" y="27" width="10" height="10" rx="2" stroke="#00C896" stroke-width="1.8"/>
+              <circle cx="20" cy="18" r="8" stroke="#00C896" stroke-width="1.8"/>
+              <path d="M16 16c0-1.1.9-2 2-2h4a2 2 0 0 1 2 2" stroke="#00C896" stroke-width="1.2"/>
+              <path d="M17 21c1 1.5 5 1.5 6 0" stroke="#00C896" stroke-width="1.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Reconocimiento facial OSINT</h3>
+          <p class="card-desc">Análisis comparativo de imágenes mediante motores de búsqueda visual y herramientas OSINT. Identifica coincidencias de imágenes en internet y analiza posibles relaciones entre fotografías públicas.</p>
+          <div class="card-tags">
+            <span>Búsqueda visual</span>
+            <span>Comparación de imágenes</span>
+            <span>Fuentes abiertas</span>
+          </div>
+          <a href="https://wa.me/51921943761?text=Hola%20quiero%20solicitar%20un%20RECONOCIMIENTO%20FACIAL%20OSINT%20en%20Data%20Peruvian%20Analytics" target="_blank" class="btn btn-card">
+            Solicitar investigación
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card" data-index="04">
+          <div class="card-glow"></div>
+          <div class="card-number">04</div>
+          <div class="card-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+              <circle cx="20" cy="18" r="9" stroke="#00C896" stroke-width="1.8"/>
+              <circle cx="20" cy="18" r="3" fill="#00C896"/>
+              <line x1="20" y1="4" x2="20" y2="9" stroke="#00C896" stroke-width="1.8" stroke-linecap="round"/>
+              <line x1="20" y1="27" x2="20" y2="32" stroke="#00C896" stroke-width="1.8" stroke-linecap="round"/>
+              <line x1="6" y1="18" x2="11" y2="18" stroke="#00C896" stroke-width="1.8" stroke-linecap="round"/>
+              <line x1="29" y1="18" x2="34" y2="18" stroke="#00C896" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M20 27l-4 8h8l-4-8z" fill="#00C896" opacity="0.5"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Geolocalización OSINT</h3>
+          <p class="card-desc">Análisis geoespacial de fotografías o videos mediante técnicas OSINT. Identifica posibles ubicaciones analizando paisajes, estructuras, señales, mapas y referencias geográficas visibles.</p>
+          <div class="card-tags">
+            <span>Análisis geoespacial</span>
+            <span>Fotos y videos</span>
+            <span>Georeferenciación</span>
+          </div>
+          <a href="https://wa.me/51921943761?text=Hola%20quiero%20solicitar%20una%20GEOLOCALIZACION%20OSINT%20en%20Data%20Peruvian%20Analytics" target="_blank" class="btn btn-card">
+            Solicitar investigación
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRECIOS -->
+  <section class="section pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Tarifas</span>
+        <h2 class="section-title">Planes de <span class="accent">investigación</span></h2>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-tier">Básico</div>
+          <div class="pricing-price"><span>S/10.00</span> – <span>S/15.00</span></div>
+          <p class="pricing-desc">Consultas básicas de información pública</p>
+          <ul class="pricing-features">
+            <li>Búsqueda en fuentes abiertas</li>
+            <li>Informe de resultados básico</li>
+            <li>Entrega rápida</li>
+          </ul>
+          <a href="https://wa.me/51921943761?text=Hola%20quiero%20el%20plan%20Basico%20de%20Data%20Peruvian%20Analytics" target="_blank" class="btn btn-outline">Solicitar</a>
+        </div>
+        <div class="pricing-card pricing-featured">
+          <div class="pricing-badge-top">Más popular</div>
+          <div class="pricing-tier">Completo</div>
+          <div class="pricing-price"><span>S/25.00</span> – <span>S/50.00</span></div>
+          <p class="pricing-desc">Investigaciones completas con informe detallado</p>
+          <ul class="pricing-features">
+            <li>Análisis profundo OSINT</li>
+            <li>Múltiples fuentes digitales</li>
+            <li>Informe profesional completo</li>
+            <li>Soporte durante el proceso</li>
+          </ul>
+          <a href="https://wa.me/51921943761?text=Hola%20quiero%20el%20plan%20Completo%20de%20Data%20Peruvian%20Analytics" target="_blank" class="btn btn-primary">Solicitar</a>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-tier">Especializado</div>
+          <div class="pricing-price">S/80.00<span class="pricing-plus">+</span></div>
+          <p class="pricing-desc">Análisis especializados con datos precisos públicos y privados</p>
+          <ul class="pricing-features">
+            <li>Análisis avanzado y técnico</li>
+            <li>Geolocalización · Facial OSINT</li>
+            <li>Planes mensuales empresa</li>
+            <li>Soporte prioritario</li>
+          </ul>
+          <a href="https://wa.me/51921943761?text=Hola%20quiero%20el%20plan%20Especializado%20de%20Data%20Peruvian%20Analytics" target="_blank" class="btn btn-outline">Solicitar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CÓMO FUNCIONA -->
+  <section class="section how-it-works" id="como-funciona">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Proceso</span>
+        <h2 class="section-title">¿Cómo <span class="accent">funciona</span>?</h2>
+        <p class="section-desc">Un proceso simple, seguro y completamente basado en fuentes públicas y privadas.</p>
+      </div>
+
+      <div class="steps-container">
+        <div class="steps-line"></div>
+
+        <div class="step">
+          <div class="step-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <rect x="3" y="3" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/>
+              <rect x="15" y="3" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/>
+              <rect x="3" y="15" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/>
+              <rect x="15" y="15" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/>
+            </svg>
+          </div>
+          <div class="step-num">01</div>
+          <h4>Selecciona el tipo de investigación</h4>
+          <p>Elige entre nuestros 4 servicios: personas, vehículos, reconocimiento facial o geolocalización OSINT.</p>
+        </div>
+
+        <div class="step">
+          <div class="step-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <path d="M24 5.6A12 12 0 0 0 4 14c0 2.2.58 4.32 1.68 6.18L4 24l4.03-1.64A12 12 0 1 0 24 5.6z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="step-num">02</div>
+          <h4>Envía tu solicitud por WhatsApp</h4>
+          <p>Contáctanos directamente por WhatsApp. Cuéntanos los detalles de tu solicitud de investigación.</p>
+        </div>
+
+        <div class="step">
+          <div class="step-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <circle cx="14" cy="10" r="6" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M4 24c0-5.52 4.48-10 10-10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="22" cy="20" r="4" stroke="currentColor" stroke-width="1.5"/>
+              <line x1="25" y1="23" x2="27" y2="25" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="step-num">03</div>
+          <h4>Análisis con herramientas OSINT</h4>
+          <p>Nuestro equipo analiza la información utilizando metodologías OSINT avanzadas en fuentes exclusivamente públicas y otras privadas.</p>
+        </div>
+
+        <div class="step">
+          <div class="step-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <rect x="4" y="3" width="20" height="22" rx="3" stroke="currentColor" stroke-width="1.8"/>
+              <line x1="9" y1="9" x2="19" y2="9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <line x1="9" y1="14" x2="19" y2="14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M9 19h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M19 17l2 2 4-4" stroke="#00C896" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="step-num">04</div>
+          <h4>Recibe tu informe digital</h4>
+          <p>Obtienes un informe de investigación digital detallado con todos los hallazgos encontrados en fuentes abiertas y privadas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEGURIDAD -->
+  <section class="section security">
+    <div class="container">
+      <div class="security-inner">
+        <div class="security-icon-big">
+          <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+            <path d="M32 4L8 14v16c0 14.7 10.3 28.4 24 32 13.7-3.6 24-17.3 24-32V14L32 4z" stroke="#00C896" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M22 32l7 7 13-13" stroke="#00C896" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="security-content">
+          <h2>100% Legal y transparente</h2>
+          <p>Data Peruvian Analytics utiliza exclusivamente herramientas de inteligencia de fuentes abiertas y privadas <strong>(OSINT)</strong> y analiza sotisficadamente información solicitada por sus clientes.</p>
+          <p>No se accede a bases de datos privadas ni se realizan actividades que vulneren la privacidad o la legislación vigente.</p>
+          <div class="security-badges">
+            <div class="sec-badge"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="#00C896" stroke-width="1.2"/><path d="M5 8l2 2 4-4" stroke="#00C896" stroke-width="1.5" stroke-linecap="round"/></svg>Solo fuentes públicas</div>
+            <div class="sec-badge"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="#00C896" stroke-width="1.2"/><path d="M5 8l2 2 4-4" stroke="#00C896" stroke-width="1.5" stroke-linecap="round"/></svg>Sin bases privadas</div>
+            <div class="sec-badge"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="#00C896" stroke-width="1.2"/><path d="M5 8l2 2 4-4" stroke="#00C896" stroke-width="1.5" stroke-linecap="round"/></svg>Metodología OSINT</div>
+            <div class="sec-badge"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="#00C896" stroke-width="1.2"/><path d="M5 8l2 2 4-4" stroke="#00C896" stroke-width="1.5" stroke-linecap="round"/></svg>Marco legal vigente</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTES -->
+  <section class="section clients">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">¿Para quién?</span>
+        <h2 class="section-title">Clientes que <span class="accent">confían</span> en nosotros</h2>
+      </div>
+      <div class="clients-grid">
+        <div class="client-card">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><path d="M6 30V12l12-8 12 8v18H22v-8h-8v8H6z" stroke="#00C896" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <h4>Abogados</h4>
+          <p>Verificación de información pública para casos legales</p>
+        </div>
+        <div class="client-card">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><path d="M18 4l14 4-2 14-12 10L6 22 4 8l14-4z" stroke="#00C896" stroke-width="1.8" stroke-linejoin="round"/><circle cx="18" cy="18" r="4" stroke="#00C896" stroke-width="1.5"/></svg>
+          <h4>Periodistas</h4>
+          <p>Investigación de personas e información para reportajes</p>
+        </div>
+        <div class="client-card">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect x="4" y="8" width="28" height="20" rx="3" stroke="#00C896" stroke-width="1.8"/><circle cx="18" cy="18" r="5" stroke="#00C896" stroke-width="1.5"/><line x1="4" y1="14" x2="32" y2="14" stroke="#00C896" stroke-width="1.2"/></svg>
+          <h4>Investigadores</h4>
+          <p>Análisis de datos públicos para investigaciones formales</p>
+        </div>
+        <div class="client-card">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect x="4" y="10" width="28" height="18" rx="3" stroke="#00C896" stroke-width="1.8"/><path d="M12 10V8a6 6 0 0 1 12 0v2" stroke="#00C896" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <h4>Empresas</h4>
+          <p>Due diligence y verificación de socios o proveedores</p>
+        </div>
+        <div class="client-card">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="14" r="7" stroke="#00C896" stroke-width="1.8"/><path d="M6 32c0-6.63 5.37-12 12-12s12 5.37 12 12" stroke="#00C896" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <h4>Particulares</h4>
+          <p>Verificación personal de información de interés</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section contact" id="contacto">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contacto</span>
+        <h2 class="section-title">Hablemos <span class="accent">ahora</span></h2>
+        <p class="section-desc">Canal principal: WhatsApp. Respondemos a la brevedad.</p>
+      </div>
+
+      <div class="contact-number">
+        <span class="phone-icon">📱</span>
+        <a href="tel:+51921943761">+51 921 943 761</a>
+      </div>
+
+      <div class="contact-buttons">
+        <a href="https://wa.me/51921943761?text=Hola%20quiero%20solicitar%20una%20investigacion%20en%20Data%20Peruvian%20Analytics" target="_blank" class="contact-btn whatsapp">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.93 11.93 0 0 0 12 0C5.37 0 0 5.37 0 12c0 2.11.55 4.16 1.6 5.97L0 24l6.23-1.57A12 12 0 0 0 12 24c6.63 0 12-5.37 12-12a11.93 11.93 0 0 0-3.48-8.52zM12 22a10 10 0 0 1-5.11-1.4l-.37-.22-3.7.93.99-3.6-.24-.38A10 10 0 1 1 12 22zm5.5-7.5c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07a8.15 8.15 0 0 1-2.4-1.48 9 9 0 0 1-1.66-2.07c-.17-.3-.02-.46.13-.6.14-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.07-.15-.68-1.63-.93-2.23-.24-.58-.49-.5-.68-.51-.17 0-.38-.02-.58-.02s-.53.07-.8.38c-.28.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.1 4.49.71.31 1.27.5 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.18-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+          WhatsApp
+          <span class="contact-btn-sub">Canal principal</span>
+        </a>
+        <a href="https://t.me/+51921943761" target="_blank" class="contact-btn telegram">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+          Telegram
+          <span class="contact-btn-sub">Alternativa</span>
+        </a>
+        <a href="https://m.me/dataperuviananalytics" target="_blank" class="contact-btn messenger">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 4.974 0 11.111c0 3.498 1.744 6.614 4.469 8.654V24l4.088-2.242c1.092.3 2.246.464 3.443.464 6.627 0 12-4.975 12-11.111C24 4.974 18.627 0 12 0zm1.191 14.963l-3.055-3.26-5.963 3.26L10.732 8l3.131 3.259L19.752 8l-6.561 6.963z"/></svg>
+          Facebook Messenger
+          <span class="contact-btn-sub">Disponible</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#inicio" class="nav-logo">
+          <div class="logo-mark">
+            <svg width="32" height="32" viewBox="0 0 36 36" fill="none">
+              <circle cx="18" cy="18" r="17" stroke="#00C896" stroke-width="1.5"/>
+              <path d="M11 10 L13 8 L16 9 L19 8 L22 10 L24 12 L23 15 L25 18 L24 22 L22 26 L19 28 L16 27 L13 25 L11 22 L10 18 L11 14 Z" fill="none" stroke="#00C896" stroke-width="1.2" stroke-linejoin="round"/>
+              <circle cx="21" cy="15" r="5" fill="none" stroke="#00C896" stroke-width="1.5"/>
+              <line x1="25" y1="19" x2="28" y2="22" stroke="#00C896" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-primary">Data Peruvian</span>
+            <span class="logo-secondary">Analytics</span>
+          </div>
+        </a>
+        <p class="footer-tagline">Plataforma de investigación digital basada en inteligencia de fuentes abiertas.</p>
+        <p class="footer-legal">Todos los análisis se realizan exclusivamente con información pública disponible en internet.</p>
+      </div>
+      <div class="footer-links">
+        <h5>Servicios</h5>
+        <ul>
+          <li><a href="#servicios">Investigación de personas</a></li>
+          <li><a href="#servicios">Investigación de vehículos</a></li>
+          <li><a href="#servicios">Reconocimiento facial OSINT</a></li>
+          <li><a href="#servicios">Geolocalización OSINT</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h5>Contacto</h5>
+        <ul>
+          <li><a href="https://wa.me/51921943761" target="_blank">WhatsApp</a></li>
+          <li><a href="https://t.me/+51921943761" target="_blank">Telegram</a></li>
+          <li><a href="tel:+51921943761">+51 921 943 761</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>© 2025 Data Peruvian Analytics. Todos los derechos reservados.</span>
+        <span>Investigación OSINT · Fuentes Públicas · Perú</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a href="https://wa.me/51921943761?text=Hola%20quiero%20solicitar%20una%20investigacion%20en%20Data%20Peruvian%20Analytics" target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M20.52 3.48A11.93 11.93 0 0 0 12 0C5.37 0 0 5.37 0 12c0 2.11.55 4.16 1.6 5.97L0 24l6.23-1.57A12 12 0 0 0 12 24c6.63 0 12-5.37 12-12a11.93 11.93 0 0 0-3.48-8.52zM12 22a10 10 0 0 1-5.11-1.4l-.37-.22-3.7.93.99-3.6-.24-.38A10 10 0 1 1 12 22zm5.5-7.5c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07a8.15 8.15 0 0 1-2.4-1.48 9 9 0 0 1-1.66-2.07c-.17-.3-.02-.46.13-.6.14-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.07-.15-.68-1.63-.93-2.23-.24-.58-.49-.5-.68-.51-.17 0-.38-.02-.58-.02s-.53.07-.8.38c-.28.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.1 4.49.71.31 1.27.5 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.18-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+    <span class="float-tooltip">¿Necesitas ayuda?</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
